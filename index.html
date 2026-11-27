@@ -1,106 +1,249 @@
+
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>数屿 DIGITAL | 数字商品商城</title>
+<title>数屿 DIGITAL - 数字生活商城</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#f4f6fb;color:#182238;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
-header{background:#101b32;color:white;padding:25px 20px 65px}
-nav{max-width:1000px;margin:auto;display:flex;justify-content:space-between;align-items:center}
-.logo{font-size:23px;font-weight:bold;letter-spacing:2px}
-.logo span{color:#879cff}
-.hero{max-width:1000px;margin:65px auto 0}
-.hero small{color:#91a5ff;letter-spacing:3px}
-.hero h1{font-size:40px;line-height:1.4}
-.hero p{color:#c0c9da;line-height:1.9}
-main{max-width:1000px;margin:-25px auto 60px;padding:0 18px}
-.features{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-.feature,.product{background:white;border-radius:16px;padding:18px;text-align:center}
-h2{margin-top:35px}
-.filters{display:flex;gap:9px;flex-wrap:wrap;margin:18px 0}
-button{border:0;border-radius:10px;padding:11px 15px;background:#e7ebfa;color:#25345c;font-weight:bold}
-.products{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
-.product{text-align:left;box-shadow:0 5px 20px #17264a0b}
-.product .emoji{font-size:35px}
-.product p{font-size:14px;color:#758097;line-height:1.7}
-.price{color:#536dfe;font-weight:bold}
-.contact{background:#101b32;color:white;padding:25px;border-radius:18px;margin-top:30px;line-height:1.8}
-footer{text-align:center;background:#101b32;color:#aab5ca;padding:30px;font-size:13px}
+body{
+ margin:0;
+ font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;
+ background:#f5f7fb;
+ color:#17233c;
+}
+header{
+ background:linear-gradient(135deg,#101b32,#263d68);
+ color:white;
+ padding:24px 20px 75px;
+}
+nav{
+ max-width:1100px;
+ margin:auto;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+}
+.logo{font-size:23px;font-weight:750;letter-spacing:1px}
+.logo span{color:#91aaff}
+.nav-tag{font-size:12px;color:#cbd5ed}
+.hero{max-width:1100px;margin:75px auto 0}
+.hero small{color:#a9bcff;letter-spacing:3px}
+.hero h1{font-size:42px;line-height:1.35;margin:18px 0}
+.hero p{color:#c6d0e3;line-height:1.9;font-size:15px}
+.hero-button{
+ display:inline-block;
+ margin-top:15px;
+ padding:13px 22px;
+ border-radius:30px;
+ background:#fff;
+ color:#182747;
+ font-weight:bold;
+ text-decoration:none;
+}
+main{max-width:1100px;margin:-35px auto 60px;padding:0 18px}
+.features{
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:12px;
+}
+.feature{
+ background:white;
+ border-radius:17px;
+ padding:20px 5px;
+ text-align:center;
+ box-shadow:0 8px 25px #17233c08;
+ font-size:13px;
+ color:#46536c;
+}
+.feature b{display:block;font-size:23px;margin-bottom:9px}
+.section-head{margin:40px 0 20px}
+.section-head h2{margin:0;font-size:24px}
+.section-head p{color:#8993a7;font-size:13px}
+.filters{display:flex;gap:9px;flex-wrap:wrap;margin:20px 0}
+.filters button{
+ border:1px solid #e5e9f2;
+ background:white;
+ padding:10px 16px;
+ border-radius:30px;
+ color:#526078;
+}
+.filters button.active{
+ background:#182b50;
+ color:white;
+ border-color:#182b50;
+}
+.products{
+ display:grid;
+ grid-template-columns:repeat(2,minmax(0,1fr));
+ gap:14px;
+}
+.product{
+ background:white;
+ border:1px solid #edf0f5;
+ border-radius:19px;
+ padding:18px;
+ box-shadow:0 8px 24px #17233c06;
+}
+.product-icon{
+ height:75px;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ border-radius:14px;
+ background:linear-gradient(135deg,#edf2ff,#f7f9ff);
+ font-size:38px;
+}
+.product h3{font-size:16px;margin:16px 0 8px}
+.product p{font-size:13px;line-height:1.7;color:#8791a3;min-height:44px}
+.price{font-size:15px;font-weight:bold;color:#304f91}
+.product button{
+ width:100%;
+ margin-top:15px;
+ padding:11px 8px;
+ border:0;
+ border-radius:10px;
+ background:#182b50;
+ color:white;
+ font-weight:bold;
+}
+.notice{
+ margin-top:28px;
+ padding:18px;
+ background:#fff;
+ border:1px solid #edf0f5;
+ border-radius:16px;
+ color:#737f94;
+ font-size:12px;
+ line-height:1.9;
+}
+.contact{
+ margin-top:25px;
+ padding:26px 20px;
+ border-radius:20px;
+ background:linear-gradient(135deg,#172744,#304b7c);
+ color:white;
+}
+.contact h2{margin-top:0}
+.contact p{font-size:14px;line-height:1.8;color:#d0d9e9}
+.contact a{
+ display:inline-block;
+ margin-top:8px;
+ padding:12px 20px;
+ background:white;
+ color:#182b50;
+ text-decoration:none;
+ border-radius:25px;
+ font-weight:bold;
+}
+footer{
+ text-align:center;
+ padding:32px 15px;
+ background:#101b32;
+ color:#aab5ca;
+ font-size:12px;
+ line-height:2;
+}
+@media(min-width:700px){
+ .products{grid-template-columns:repeat(3,1fr)}
+ .hero h1{font-size:52px}
+}
 </style>
 </head>
 <body>
+
 <header>
 <nav>
-<div class="logo">数屿 <span>DIGITAL</span></div>
-<div>数字生活 · 精选服务</div>
+ <div class="logo">数屿 <span>DIGITAL</span></div>
+ <div class="nav-tag">数字生活 · 精选服务</div>
 </nav>
 <div class="hero">
-<small>DIGITAL GOODS · AI SERVICES</small>
-<h1>让数字生活<br>更简单一点。</h1>
-<p>精选数字商品与 AI 服务。<br>商品信息透明，订单由人工审核处理。</p>
+ <small>DIGITAL GOODS · AI SERVICES</small>
+ <h1>让数字生活<br>更简单一点。</h1>
+ <p>精选数字商品与 AI 服务。<br>透明展示，认真服务每一位用户。</p>
+ <a class="hero-button" href="#products">探索精选商品 →</a>
 </div>
 </header>
 
 <main>
 <div class="features">
-<div class="feature">🛡️<br>人工审核</div>
-<div class="feature">💬<br>购买咨询</div>
-<div class="feature">📦<br>订单服务</div>
+ <div class="feature"><b>🛡️</b>来源审核</div>
+ <div class="feature"><b>💬</b>购买咨询</div>
+ <div class="feature"><b>📦</b>人工服务</div>
 </div>
 
-<h2>精选数字商品</h2>
+<div class="section-head" id="products">
+ <h2>精选数字商品</h2>
+ <p>发现适合你的数字服务</p>
+</div>
 
 <div class="filters">
-<button onclick="show('全部')">全部商品</button>
-<button onclick="show('AI工具')">AI工具</button>
-<button onclick="show('苹果数字商品')">苹果数字商品</button>
-<button onclick="show('软件服务')">软件服务</button>
+ <button class="active" onclick="show('全部',this)">全部商品</button>
+ <button onclick="show('AI工具',this)">AI 工具</button>
+ <button onclick="show('苹果数字商品',this)">苹果数字商品</button>
+ <button onclick="show('软件服务',this)">软件服务</button>
 </div>
 
 <div class="products">
-<div class="product" data-cat="AI工具">
-<div class="emoji">🤖</div>
-<h3>AI 会员服务</h3>
-<p>正规授权的 AI 工具及会员服务咨询。</p>
-<div class="price">人工询价</div>
+ <div class="product" data-cat="AI工具">
+  <div class="product-icon">🤖</div>
+  <h3>AI 会员服务</h3>
+  <p>了解正规授权的 AI 工具与会员服务。</p>
+  <div class="price">人工询价</div>
+  <button onclick="consult('AI 会员服务')">咨询详情</button>
+ </div>
+
+ <div class="product" data-cat="苹果数字商品">
+  <div class="product-icon">🍎</div>
+  <h3>苹果数字商品</h3>
+  <p>了解正规来源的苹果数字商品与服务。</p>
+  <div class="price">人工询价</div>
+  <button onclick="consult('苹果数字商品')">咨询详情</button>
+ </div>
+
+ <div class="product" data-cat="软件服务">
+  <div class="product-icon">💻</div>
+  <h3>正版软件服务</h3>
+  <p>正版软件及合法授权数字服务咨询。</p>
+  <div class="price">人工询价</div>
+  <button onclick="consult('正版软件服务')">咨询详情</button>
+ </div>
 </div>
 
-<div class="product" data-cat="苹果数字商品">
-<div class="emoji">🍎</div>
-<h3>苹果数字商品</h3>
-<p>正规来源的苹果数字商品咨询。</p>
-<div class="price">人工询价</div>
+<div class="notice">
+ <b>购买须知</b><br>
+ 当前网站为展示测试版本，暂未接入真实支付和订单系统。商品上架前需核实来源、授权及销售资格。请勿向任何人提供账户密码或短信验证码。
 </div>
 
-<div class="product" data-cat="软件服务">
-<div class="emoji">💻</div>
-<h3>正版软件服务</h3>
-<p>合法授权软件及数字服务。</p>
-<div class="price">人工询价</div>
-</div>
-</div>
-
-<div class="contact">
-<h3>需要购买帮助？</h3>
-欢迎咨询商品详情、授权来源及购买流程。
-<br>当前为测试页面，暂未接入真实支付。
+<div class="contact" id="contact">
+ <h2>需要购买帮助？</h2>
+ <p>对商品有疑问？欢迎咨询商品详情、授权来源及购买流程。</p>
+ <a href="mailto:service@example.com">联系商城客服</a>
 </div>
 </main>
 
 <footer>
-<h3>数屿 DIGITAL</h3>
-让数字生活，更简单一点。
-<br>© 2026 数屿 DIGITAL
+ <h3>数屿 DIGITAL</h3>
+ 让数字生活，更简单一点。<br>
+ 数字商品 · AI 服务 · 正版软件<br>
+ © 2026 数屿 DIGITAL
 </footer>
 
 <script>
-function show(category){
-document.querySelectorAll('.product').forEach(function(item){
-item.style.display=(category==='全部'||item.dataset.cat===category)?'block':'none';
-});
+function show(category,button){
+ document.querySelectorAll('.product').forEach(function(item){
+  item.style.display=(category==='全部'||item.dataset.cat===category)?'block':'none';
+ });
+ document.querySelectorAll('.filters button').forEach(function(btn){
+  btn.classList.remove('active');
+ });
+ button.classList.add('active');
+}
+function consult(name){
+ alert('你选择了：'+name+'。目前为测试页面，客服联系方式尚未配置。');
 }
 </script>
+
 </body>
 </html>
