@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>数屿 DIGITAL | 数字商品商城</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f6fb;color:#182238;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+header{background:#101b32;color:white;padding:25px 20px 65px}
+nav{max-width:1000px;margin:auto;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:23px;font-weight:bold;letter-spacing:2px}
+.logo span{color:#879cff}
+.hero{max-width:1000px;margin:65px auto 0}
+.hero small{color:#91a5ff;letter-spacing:3px}
+.hero h1{font-size:40px;line-height:1.4}
+.hero p{color:#c0c9da;line-height:1.9}
+main{max-width:1000px;margin:-25px auto 60px;padding:0 18px}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.feature,.product{background:white;border-radius:16px;padding:18px;text-align:center}
+h2{margin-top:35px}
+.filters{display:flex;gap:9px;flex-wrap:wrap;margin:18px 0}
+button{border:0;border-radius:10px;padding:11px 15px;background:#e7ebfa;color:#25345c;font-weight:bold}
+.products{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.product{text-align:left;box-shadow:0 5px 20px #17264a0b}
+.product .emoji{font-size:35px}
+.product p{font-size:14px;color:#758097;line-height:1.7}
+.price{color:#536dfe;font-weight:bold}
+.contact{background:#101b32;color:white;padding:25px;border-radius:18px;margin-top:30px;line-height:1.8}
+footer{text-align:center;background:#101b32;color:#aab5ca;padding:30px;font-size:13px}
+</style>
+</head>
+<body>
+<header>
+<nav>
+<div class="logo">数屿 <span>DIGITAL</span></div>
+<div>数字生活 · 精选服务</div>
+</nav>
+<div class="hero">
+<small>DIGITAL GOODS · AI SERVICES</small>
+<h1>让数字生活<br>更简单一点。</h1>
+<p>精选数字商品与 AI 服务。<br>商品信息透明，订单由人工审核处理。</p>
+</div>
+</header>
+
+<main>
+<div class="features">
+<div class="feature">🛡️<br>人工审核</div>
+<div class="feature">💬<br>购买咨询</div>
+<div class="feature">📦<br>订单服务</div>
+</div>
+
+<h2>精选数字商品</h2>
+
+<div class="filters">
+<button onclick="show('全部')">全部商品</button>
+<button onclick="show('AI工具')">AI工具</button>
+<button onclick="show('苹果数字商品')">苹果数字商品</button>
+<button onclick="show('软件服务')">软件服务</button>
+</div>
+
+<div class="products">
+<div class="product" data-cat="AI工具">
+<div class="emoji">🤖</div>
+<h3>AI 会员服务</h3>
+<p>正规授权的 AI 工具及会员服务咨询。</p>
+<div class="price">人工询价</div>
+</div>
+
+<div class="product" data-cat="苹果数字商品">
+<div class="emoji">🍎</div>
+<h3>苹果数字商品</h3>
+<p>正规来源的苹果数字商品咨询。</p>
+<div class="price">人工询价</div>
+</div>
+
+<div class="product" data-cat="软件服务">
+<div class="emoji">💻</div>
+<h3>正版软件服务</h3>
+<p>合法授权软件及数字服务。</p>
+<div class="price">人工询价</div>
+</div>
+</div>
+
+<div class="contact">
+<h3>需要购买帮助？</h3>
+欢迎咨询商品详情、授权来源及购买流程。
+<br>当前为测试页面，暂未接入真实支付。
+</div>
+</main>
+
+<footer>
+<h3>数屿 DIGITAL</h3>
+让数字生活，更简单一点。
+<br>© 2026 数屿 DIGITAL
+</footer>
+
+<script>
+function show(category){
+document.querySelectorAll('.product').forEach(function(item){
+item.style.display=(category==='全部'||item.dataset.cat===category)?'block':'none';
+});
+}
+</script>
+</body>
+</html>
