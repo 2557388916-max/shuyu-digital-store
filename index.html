@@ -139,7 +139,12 @@ function filterProducts(category,button){
 function consult(name){
  if(name==='AI 工具与会员服务'){
   document.getElementById('ai-detail').style.display='flex';
- }else{
+ }else if(name==='苹果数字商品'){
+  document.getElementById('apple-detail').style.display='flex';
+}else if(name==='正版软件服务'){
+  document.getElementById('software-detail').style.display='flex';
+
+  }else{
   alert('你选择了：'+name+'。详情请联系客服咨询。');
  }
 }
@@ -163,5 +168,25 @@ function consult(name){
   复制微信号
   </button>
 </section>
+ <div id="apple-detail" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.7);z-index:9999;justify-content:center;align-items:center;padding:20px;">
+  <div style="background:white;color:#172033;padding:25px;border-radius:18px;max-width:420px;width:100%;">
+    <h2>苹果数字商品</h2>
+    <p>提供苹果相关数字商品及正规服务咨询。</p>
+    <p>服务内容：商品介绍、购买流程指导、使用问题咨询。</p>
+    <p>价格：请联系客服咨询</p>
+    <p>购买前请核实商品来源及授权情况，具体服务以实际确认内容为准。</p>
+    <button onclick="document.getElementById('apple-detail').style.display='none'" style="background:#0b2450;color:white;border:0;border-radius:20px;padding:12px 25px;">关闭详情</button>
+  </div>
+</div>
+ <div id="software-detail" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.7);z-index:9999;justify-content:center;align-items:center;padding:20px;">
+  <div style="background:white;color:#172033;padding:25px;border-radius:18px;max-width:420px;width:100%;">
+    <h2>正版软件服务</h2>
+    <p>提供正版软件、办公工具及合法授权服务咨询。</p>
+    <p>服务内容：软件介绍、授权方式说明、安装使用指导。</p>
+    <p>价格：请联系客服咨询</p>
+    <p>购买前请核实软件授权及销售渠道，具体服务以实际确认内容为准。</p>
+    <button onclick="document.getElementById('software-detail').style.display='none'" style="background:#0b2450;color:white;border:0;border-radius:20px;padding:12px 25px;">关闭详情</button>
+  </div>
+</div>
 </body>
 </html>
