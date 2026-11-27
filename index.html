@@ -137,10 +137,23 @@ function filterProducts(category,button){
  button.classList.add('active');
 }
 function consult(name){
- alert('你选择了：'+name+'。目前为展示页面，客服联系方式尚未配置。');
+ if(name==='AI 工具与会员服务'){
+  document.getElementById('ai-detail').style.display='flex';
+ }else{
+  alert('你选择了：'+name+'。详情请联系客服咨询。');
+ }
 }
 </script>
-</body>
+ <div id="ai-detail" style="display:none;position:fixed;inset:0;background:#071a3bcc;z-index:9999;align-items:center;justify-content:center;padding:20px;">
+  <div style="background:white;color:#14264a;border-radius:20px;padding:25px;max-width:420px;width:100%;">
+    <h2>AI 工具与会员服务</h2>
+    <p>了解正规渠道的 AI 工具、会员方案及使用服务。</p>
+    <p>服务内容：产品介绍、使用指导、购买流程咨询。</p>
+    <p style="color:#0865ef;font-weight:bold;">价格：请联系客服咨询</p>
+    <p style="font-size:13px;color:#71809a;">购买前请核实服务来源及授权情况。具体服务以实际确认内容为准。</p>
+    <button onclick="document.getElementById('ai-detail').style.display='none'" style="background:#0865ef;color:white;border:0;border-radius:25px;padding:12px 24px;">关闭详情</button>
+  </div>
+</div>
  <section style="background:#0b2450;color:white;padding:30px 20px;text-align:center;border-radius:18px;margin:25px 15px;">
   <h2>微信客服</h2>
   <p>数屿 DIGITAL 专属客服</p>
@@ -150,4 +163,5 @@ function consult(name){
   复制微信号
   </button>
 </section>
+</body>
 </html>
